@@ -52,4 +52,4 @@ Pack 300 participates in fundraising each fall. Scouts who participate can earn 
 
 ## Financial Assistance
 
-No family should sit out Cub Scouting because of cost. Scouting America offers **Scoutreach** camperships and assistance funds through the Last Frontier Council. Pack 300 may also have limited funds available. Reach out confidentially to the Cubmaster at [davidsharp75@gmail.com](mailto:davidsharp75@gmail.com) — we'll work something out.
+No family should sit out Cub Scouting because of cost. Scouting America offers **Scoutreach** camperships and assistance funds through the Last Frontier Council. Pack 300 may also have limited funds available. Reach out confidentially to the Cubmaster at [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) — we'll work something out.

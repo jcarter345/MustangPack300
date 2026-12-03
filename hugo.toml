@@ -52,8 +52,7 @@ summaryLength = 50
 
   # Social / contact (optional — leave blank to hide)
   # NOTE: cubmaster@mustangpack300.org is a Namecheap email forward to the Cubmaster (see README → Contact Email).
-  #       Temporarily showing the personal address below; switch back to the forward address.
-  contact_email = "davidsharp75@gmail.com"
+  contact_email = "cubmaster@mustangpack300.org"
   facebook_url  = ""
 
 [menus]
