@@ -88,6 +88,14 @@ p300Site/
 
 ---
 
+## Contact Email
+
+`cubmaster@mustangpack300.org` is a **Namecheap email forward** (Domain List → Manage → Redirect Email), set up Dec 2026. It forwards to the current Cubmaster's personal inbox, which keeps that personal address off the public site.
+
+When the Cubmaster changes, update the forward in Namecheap. No website change is needed. The address shown on the site is `contact_email` in `hugo.toml`.
+
+---
+
 ## Deploying
 
 After running `build.bat`, upload the entire contents of the `public/` folder to your web host (shared hosting, Netlify, GitHub Pages, etc.).

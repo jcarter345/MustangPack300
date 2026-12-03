@@ -51,7 +51,8 @@ summaryLength = 50
   beascout_url = "https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724"
 
   # Social / contact (optional — leave blank to hide)
-  # TODO: switch back to cubmaster@mustangpack300.org once that mailbox is set up
+  # NOTE: cubmaster@mustangpack300.org is a Namecheap email forward to the Cubmaster (see README → Contact Email).
+  #       Temporarily showing the personal address below; switch back to the forward address.
   contact_email = "davidsharp75@gmail.com"
   facebook_url  = ""
 
