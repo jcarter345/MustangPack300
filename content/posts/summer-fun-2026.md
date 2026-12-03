@@ -1,7 +1,7 @@
 ---
 title: "Summer Fun with Pack 300!"
 date: 2026-04-29T09:00:00-06:00
-draft: false
+draft: true
 description: "Pack 300 has a summer full of adventures lined up — mark your calendars for June, July, and August!"
 categories: ["Events"]
 tags: ["summer", "activities", "family"]

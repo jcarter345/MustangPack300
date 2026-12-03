@@ -95,3 +95,9 @@ After running `build.bat`, upload the entire contents of the `public/` folder to
 For **Netlify** drag-and-drop deployment:
 1. Run `build.bat`
 2. Drag the `public/` folder to [app.netlify.com/drop](https://app.netlify.com/drop)
+
+---
+
+## TODO
+
+- **Fix `www.` subdomain:** `www.mustangpack300.org` is currently an HTTP-only Namecheap URL forward, so `https://www.` fails. In Namecheap DNS, replace it with a CNAME record `www` → `jcarter345.github.io`.

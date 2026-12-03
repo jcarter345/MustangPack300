@@ -19,25 +19,25 @@ categories:
     icon: "🏅"
     links:
       - title: "Scoutbook"
-        url: "https://www.scoutbook.com"
+        url: "https://scoutbook.scouting.org"
         description: "Track advancement, awards, and attendance online."
       - title: "Cub Scout Advancement & Awards"
         url: "https://www.scouting.org/programs/cub-scouts/advancement-and-awards/"
         description: "Browse all Cub Scout ranks, adventures, and special awards."
-      - title: "BSA Insignia Guide"
+      - title: "Scouting America Insignia Guide"
         url: "https://www.scouting.org/resources/insignia-guide/"
         description: "Official guide to wearing the Scout uniform and insignia correctly."
 
   - name: "Training & Safety"
     icon: "🦺"
     links:
-      - title: "BSA Youth Protection Training"
+      - title: "Youth Protection Training"
         url: "https://www.scouting.org/training/youth-protection/"
         description: "Required Youth Protection Training for all registered adult leaders."
       - title: "Safe Scouting"
         url: "https://www.scouting.org/health-and-safety/"
         description: "Health and safety guidelines, SAFE Checklist, and emergency resources."
-      - title: "BSA Guide to Safe Scouting"
+      - title: "Guide to Safe Scouting"
         url: "https://www.scouting.org/health-and-safety/gss/"
         description: "Policies and procedures that keep Scouts safe at all activities."
 
@@ -46,7 +46,7 @@ categories:
     links:
       - title: "Last Frontier Council"
         url: "https://www.lastfrontiercouncil.org"
-        description: "Our local BSA council serving central and western Oklahoma — camp registrations, district events, and leader resources."
+        description: "Our local Scouting America council serving central and western Oklahoma — camp registrations, district events, and leader resources."
       - title: "United Methodist Church of the Good Shepherd"
         url: "https://www.umcgs.org"
         description: "Pack 300's chartered organization in Yukon, OK."

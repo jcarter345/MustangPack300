@@ -59,10 +59,7 @@ No experience is needed — free training is available online at [my.Scouting.or
 
 **What does Cub Scouting cost?**
 
-Scouting America charges the following annual registration fees:
-
-- **Youth registration:** $85/year
-- **Adult leader registration:** $65/year
+It costs **$179** for a youth to join Scouting America (as listed on Pack 300's [BeAScout page](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724)). See [Costs & Dues](/costs/) for the full breakdown.
 
 Pack 300 also collects pack dues to cover awards, supplies, and activities — contact the pack for our current rate. Uniform and handbook costs vary; see [ScoutShop.org](https://www.scoutshop.org) for pricing. Financial assistance is available — ask the Cubmaster for information.
 

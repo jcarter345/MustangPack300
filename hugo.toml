@@ -1,3 +1,5 @@
+# TODO: www.mustangpack300.org is an HTTP-only Namecheap URL forward. Replace it with a
+#       DNS CNAME record  www -> jcarter345.github.io  so https://www. works.
 baseURL = "https://mustangpack300.org/"
 languageCode = "en-us"
 title = "Cub Scout Pack 300 | Yukon, OK"
@@ -11,10 +13,10 @@ summaryLength = 50
   pagerSize = 6
 
 [params]
-  description = "Cub Scout Pack 300 — Do Your Best!"
+  description = "Cub Scout Pack 300 in Yukon, OK — fun, friendship, and adventure for kids in kindergarten through 5th grade. Visitors always welcome!"
   tagline = "Do Your Best"
   pack_number = "300"
-  og_image    = "/images/CubScoutsLogo-nobg.png"
+  og_image    = "/images/og-share.jpg"
 
   # Calendar subscribe URLs (shown as buttons on the Events page)
   # Google: https://calendar.google.com/calendar/r?cid=YOUR_CALENDAR_ID
@@ -31,13 +33,13 @@ summaryLength = 50
   # Format: https://calendar.google.com/calendar/r?cid=YOUR_CALENDAR_ID
   # Find it in Google Calendar → Settings → your calendar → "Integrate calendar"
   calendar_subscribe_google = ""
-  calendar_subscribe_ical   = "https://calendar.google.com/calendar/ical/igpr8g4eooml2pp2omo7fv2707qgoob8%40import.calendar.google.com/public/basic.ics"
+  calendar_subscribe_ical   = "webcal://calendar.google.com/calendar/ical/igpr8g4eooml2pp2omo7fv2707qgoob8%40import.calendar.google.com/public/basic.ics"
 
   # Google Calendar embed URL
   # To get this: open Google Calendar → Settings (gear) → your calendar → "Integrate calendar"
   # Copy the "Embed code" src URL and paste it below.
   # Your calendar must be set to Public for this to work.
-  calendar_embed_url = "https://calendar.google.com/calendar/embed?src=igpr8g4eooml2pp2omo7fv2707qgoob8%40import.calendar.google.com&ctz=America%2FChicago"
+  calendar_embed_url = "https://calendar.google.com/calendar/embed?src=igpr8g4eooml2pp2omo7fv2707qgoob8%40import.calendar.google.com&ctz=America%2FChicago&title=Pack%20300%20Events"
 
   # Location & meeting info (shown on homepage quick-facts strip)
   location         = "10928 SW 15th St, Yukon, OK 73099"

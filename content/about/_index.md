@@ -39,11 +39,11 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 ## Joining Pack 300
 
-![Scouts and their leader at a community food drive](/images/20231227-13-55-12-10-photo-CSBC.jpg)
+![Cub Scouts serving their community (Scouting America photo)](/images/20231227-13-55-12-10-photo-CSBC.jpg)
 
 Thinking about joining Pack 300? We welcome new Scouts at any point during the year!
 
-1. Visit [BeAScout.org](https://beascout.scouting.org) to officially register online.
+1. Visit our [BeAScout.org page](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724) to officially register online.
 2. Contact our Cubmaster at the email above with any questions.
 3. Come to a meeting — visitors are always welcome!
 

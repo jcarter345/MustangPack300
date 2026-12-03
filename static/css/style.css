@@ -753,7 +753,7 @@ img { max-width: 100%; height: auto; display: block; }
 .footer-tagline { color: var(--gold); font-size: .85rem; font-weight: 600; letter-spacing: .04em; }
 .footer-contact { font-size: .85rem; }
 .footer-contact a { color: var(--gold); }
-.footer-copy { font-size: .78rem; margin-top: .5rem; color: rgba(255,255,255,.45); }
+.footer-copy { font-size: .78rem; margin-top: .5rem; color: rgba(255,255,255,.7); }
 
 /* ============================================================
    PHOTO GALLERY
@@ -819,7 +819,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-size: .78rem;
   text-transform: uppercase;
   letter-spacing: .14em;
-  color: var(--gold-dark);
+  color: var(--red);
   margin-bottom: .4rem;
 }
 .visit-headline {
@@ -1047,3 +1047,13 @@ img { max-width: 100%; height: auto; display: block; }
   .fact:last-child { border-bottom: none; }
   .cta-buttons { flex-direction: column; align-items: center; }
 }
+
+/* ===== Demo polish (Dec 2026) ===== */
+/* Long emails/URLs in tables wrap instead of forcing sideways scroll on phones */
+.prose td { overflow-wrap: anywhere; }
+/* Home "About" block: section already has padding, avoid doubled gap */
+.about-section .about-content { margin: 0 auto; }
+/* Larger tap target for the mobile menu button */
+.nav-toggle { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+/* Visible keyboard focus everywhere */
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
