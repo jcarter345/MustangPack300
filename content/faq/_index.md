@@ -79,4 +79,4 @@ Download the free **Scouting** app (available on Apple and Android) or log in at
 
 **Where do I buy a uniform?**
 
-Official Cub Scout uniforms and handbooks are sold at [ScoutShop.org](https://www.scoutshop.org) and at your local Scouting America council service center. Your den leader can tell you exactly which pieces are required for your child's rank. Second-hand uniforms are often available through the pack — ask at a meeting.
+Official Cub Scout uniforms and handbooks are sold at [ScoutShop.org](https://www.scoutshop.org) and at your local Scouting America council service center. There's no rush: your child won't need one right away. When you're ready, your den leader can tell you which pieces your child will need for their rank. Second-hand uniforms are often available through the pack — ask at a meeting.
