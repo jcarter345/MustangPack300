@@ -13,6 +13,59 @@ For whoever maintains mustangpack300.org next. **No coding or installs are neede
 
 ---
 
+## How it all fits together
+
+### How a change goes live
+
+```mermaid
+flowchart TD
+  A["Edit a file on github.com"] --> B{"Small fix or<br/>bigger change?"}
+  B -- "small fix" --> M["Commit to main"]
+  B -- "bigger change" --> BR["Commit to a new branch"]
+  BR --> D["Run 'Deploy demo site'<br/>in MustangPack300-demo"]
+  D --> DS["demo.mustangpack300.org<br/>(red DEMO banner)"]
+  DS --> R{"Looks right?"}
+  R -- "needs changes" --> BR
+  R -- "approved" --> PR["Pull request, then Merge into main"]
+  PR --> M
+  M --> GA["GitHub Actions builds the site<br/>(about 2 minutes)"]
+  GA --> LIVE["mustangpack300.org is updated"]
+```
+
+### What connects to what
+
+```mermaid
+flowchart LR
+  V(["Parents and visitors"])
+  subgraph NC["Namecheap"]
+    DNS["Domain and DNS<br/>mustangpack300.org"]
+    EM["Email forward<br/>cubmaster@"]
+  end
+  subgraph GH["GitHub"]
+    REPO["MustangPack300 repo<br/>(site content)"]
+    LIVE["Live site<br/>(GitHub Pages)"]
+    DEMO["MustangPack300-demo repo<br/>(demo site)"]
+  end
+  V --> DNS
+  DNS -- "mustangpack300.org" --> LIVE
+  DNS -- "demo.mustangpack300.org" --> DEMO
+  REPO -- "push to main" --> LIVE
+  REPO -- "Run workflow" --> DEMO
+  EM -- "forwards to" --> CM["Cubmaster's inbox"]
+  LIVE -. "links to" .-> BS["BeAScout<br/>(registration)"]
+  LIVE -. "shows" .-> GM["Google Maps<br/>(no account)"]
+```
+
+| Piece | Who holds the login today | If it lapses or the person leaves |
+| --- | --- | --- |
+| GitHub repos (`MustangPack300`, `MustangPack300-demo`) | jcarter345 | Nobody can edit the site. The live site stays up as-is. |
+| Namecheap domain and DNS | _fill in_ | **Site disappears** from mustangpack300.org and `cubmaster@` email stops. Keep auto-renew on. |
+| Namecheap email forward | _fill in_ | `cubmaster@` mail stops arriving or goes to the old Cubmaster. |
+| BeAScout listing | Pack Key 3, via Scouting America | Registration button points to stale info. Not a website fix. |
+| Google Maps | No account | Nothing to hand off. |
+
+---
+
 ## Accounts to hand over
 
 These are what a new maintainer actually needs. Transfer them, or add the new person, **before** the old maintainer steps away.
@@ -20,6 +73,7 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | Account | What it controls | How to hand off |
 | --- | --- | --- |
 | **GitHub** repo `jcarter345/MustangPack300` | Site content and hosting | Settings → Collaborators → add the new person. Long term: transfer the repo to a pack-owned GitHub account or organization (Settings → Transfer). |
+| **GitHub** repo `jcarter345/MustangPack300-demo` | The demo/preview site | Same as above. Transfer it together with the main repo. |
 | **Namecheap** | Domain `mustangpack300.org`, DNS, and the `cubmaster@` email forward | Namecheap → Domain → *Push domain* to a pack-owned Namecheap account. Note the renewal date and turn on auto-renew. |
 | **BeAScout / my.Scouting.org** | Registration link and pack listing | Managed by the Key 3 through Scouting America, not by the website. |
 
@@ -44,6 +98,19 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | When We Meet (meeting schedule) | `content/events/_index.md` |
 | Reference links | `data/references.yaml` |
 | Address, meeting time, contact email, BeAScout link, entrance directions, map | `hugo.toml` (the `[params]` section) |
+
+### Preview a change on the demo site (before it goes live)
+
+Use this for anything bigger than a typo, or when the committee should see it first.
+
+1. Open the file and click the **pencil icon**, as usual.
+2. When you click **Commit changes**, choose **Create a new branch** and give it a short name, like `spring-recruiting`. Click **Propose changes**. (You can skip the pull request form for now.)
+3. Go to the **MustangPack300-demo** repo → **Actions** → **Deploy demo site** → **Run workflow**. Type your branch name and click **Run workflow**.
+4. In about 2 minutes, open **https://demo.mustangpack300.org**. It has a red **DEMO SITE** banner and is hidden from Google.
+5. Share the link for review. Need more changes? Edit the same branch and run the workflow again.
+6. When it's approved, open a **Pull request** for the branch in MustangPack300 and click **Merge**. The live site updates in about 2 minutes.
+
+> The demo shows **one branch at a time**: whichever was deployed last.
 
 ### Post a news item
 1. Open `content/posts/` → **Add file** → **Create new file**.

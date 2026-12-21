@@ -56,6 +56,17 @@ a:hover { text-decoration: underline; }
 
 img { max-width: 100%; height: auto; display: block; }
 
+/* ---- Demo banner (only on the demo site build) ---- */
+.demo-banner {
+  background: repeating-linear-gradient(45deg, var(--red), var(--red) 12px, #b0102a 12px, #b0102a 24px);
+  color: var(--white);
+  text-align: center;
+  font-weight: 700;
+  padding: .5rem 1rem;
+  font-size: .9rem;
+}
+.demo-banner a { color: var(--gold); text-decoration: underline; }
+
 /* ---- Skip Link ---- */
 .skip-link {
   position: absolute;
