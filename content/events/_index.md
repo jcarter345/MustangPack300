@@ -7,7 +7,7 @@ description: "When Cub Scout Pack 300 meets: Monday school nights, some weekends
 
 - **Monday nights at 6:00 PM** at United Methodist Church of the Good Shepherd.
 - We meet on Mondays that are **school nights**, meaning there's school the next day (Tuesday).
-- **No meeting** when Tuesday is a day off, such as fall break, winter break, spring break, or a teacher in-service day. If school is out on Tuesday, so are we.
+- **No meeting** when Tuesday is a day off, such as fall break, winter break, spring break, or a teacher in-service day. We follow the **Mustang Public Schools** calendar: if Mustang schools are out on Tuesday, so are we.
 
 ## Weekends
 

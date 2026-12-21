@@ -29,7 +29,7 @@ If your child joins mid-year, they enter the rank for their current grade and wo
 
 **How often does the den meet?**
 
-Pack and den meetings are held **Monday nights from 6–7 PM when there's school the next day**, plus some weekend events and at least monthly in the summer. See [When We Meet](/events/). Individual dens may also schedule their own separate meetings — your den leader will share those details at the start of the program year.
+Pack and den meetings are held **Monday nights from 6–7 PM when there's school the next day** (we follow the Mustang Public Schools calendar), plus some weekend events and at least monthly in the summer. See [When We Meet](/events/). Individual dens may also schedule their own separate meetings — your den leader will share those details at the start of the program year.
 
 ---
 
