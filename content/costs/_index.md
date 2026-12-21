@@ -26,7 +26,7 @@ Pack 300 collects dues each semester to cover rank patches, awards, den supplies
 
 ## Uniform
 
-A proper uniform isn't required on day one, but Scouts are expected to have one for pack meetings and advancement ceremonies. Costs vary by rank:
+The uniform is one of the methods of Scouting: it helps Scouts feel part of the team and gives them a place to show off what they've earned. Your child won't need one right away, so take your time. When you're ready, here's roughly what to expect:
 
 - **Shirt** — $30–$40 (rank-specific color)
 - **Pants/shorts, belt, neckerchief, and slide** — ~$40–$60 additional

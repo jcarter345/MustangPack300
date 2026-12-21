@@ -101,3 +101,4 @@ See **[HANDOFF.md](HANDOFF.md)** for the non-technical how-to, account handoff c
 ## TODO
 
 - **Fix `www.` subdomain:** `www.mustangpack300.org` is currently an HTTP-only Namecheap URL forward, so `https://www.` fails. In Namecheap DNS, replace it with a CNAME record `www` → `jcarter345.github.io`.
+- **Resident camp details (pinned for review):** the When We Meet page (`content/events/_index.md`) mentions the three-day summer resident camp in general terms. Decide whether to add the camp's name, a Last Frontier Council link, and when sign-ups usually open.
