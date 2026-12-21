@@ -33,7 +33,7 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 - **When:** Monday nights at 6:00 PM when there's school the next day ([full schedule](/events/))
 - **Where:** United Methodist Church of the Good Shepherd (UMCGS), 10928 SW 15th St, Yukon, OK 73099
-- **Entrance:** Walk around to the back of the building. Use the door by the big covered circle drive.
+- **Entrance:** Drive around to the parking lot in the back of the church. Enter through the door by the covered circle drive.
 - **Chartered Organization:** United Methodist Church of the Good Shepherd
 
 ---

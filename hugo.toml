@@ -25,7 +25,7 @@ summaryLength = 50
   bsa_council      = "Last Frontier Council"
 
   # Where families should walk in (shown on the homepage "Come See Us" card and About page)
-  entrance_note    = "Park in the church lot and walk around to the back of the building. Use the door by the big covered circle drive."
+  entrance_note    = "Drive around to the parking lot in the back of the church. Enter through the door by the covered circle drive."
   # Map shown under the entrance note (Google Maps embed, satellite view; no API key needed)
   map_embed_url    = "https://maps.google.com/maps?q=10928+SW+15th+St+Yukon+OK+73099&t=k&z=19&output=embed"
 
