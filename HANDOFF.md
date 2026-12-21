@@ -138,7 +138,7 @@ Use this for anything bigger than a typo, or when the committee should see it fi
 
 ### Update the entrance directions or map
 - Text: `entrance_note` in `hugo.toml`.
-- Map: `map_embed_url` in `hugo.toml`. To change it, open Google Maps → find the spot → **Share** → **Embed a map** → copy the `src="..."` URL.
+- Map pin and **Get Directions** button: `entrance_coords` in `hugo.toml` (latitude,longitude of the door). To change it, right-click the spot in Google Maps and click the coordinates at the top of the menu to copy them.
 
 ---
 

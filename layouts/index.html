@@ -88,12 +88,12 @@
       {{ with .Site.Params.entrance_note }}
       <p class="visit-entrance"><strong>Where to enter:</strong> {{ . }}</p>
       {{ end }}
-      {{ with .Site.Params.map_embed_url }}
+      {{ with .Site.Params.entrance_coords }}
       <div class="visit-map">
-        <iframe src="{{ . }}" title="Map of the church and the back entrance" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <iframe src="https://maps.google.com/maps?q={{ . }}&amp;t=k&amp;z=20&amp;output=embed" title="Map of the church and the back entrance" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       {{ end }}
-      <a href="https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
+      <a href="{{ with .Site.Params.entrance_coords }}https://www.google.com/maps/dir/?api=1&amp;destination={{ . }}{{ else }}https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099{{ end }}" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
     </div>
   </div>
 </section>
