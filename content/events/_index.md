@@ -17,6 +17,8 @@ Some weekends are for **special events**: campouts, the Pinewood Derby, service 
 
 We keep Scouting going through the summer with **at least one get-together a month**.
 
+The highlight of the summer is **resident camp**: a three-day camp for Cub Scouts and their families. Dates and sign-up details are shared with families ahead of time.
+
 ## Staying in the loop
 
 Registered families get event details and reminders from their den leader and the Cubmaster. Not registered yet? Just show up on a Monday school night, or [email the Cubmaster](mailto:cubmaster@mustangpack300.org) to ask about upcoming events.
