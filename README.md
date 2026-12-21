@@ -2,6 +2,8 @@
 
 Hugo-based static site for Pack 300.
 
+> **New maintainer?** Start with [HANDOFF.md](HANDOFF.md).
+
 ## Quick Start
 
 ```
@@ -98,11 +100,9 @@ When the Cubmaster changes, update the forward in Namecheap. No website change i
 
 ## Deploying
 
-After running `build.bat`, upload the entire contents of the `public/` folder to your web host (shared hosting, Netlify, GitHub Pages, etc.).
+Automatic. Every push to `main` runs `.github/workflows/hugo.yml`, which builds the site and publishes it to GitHub Pages (custom domain from `static/CNAME`). Watch progress in the repo's **Actions** tab.
 
-For **Netlify** drag-and-drop deployment:
-1. Run `build.bat`
-2. Drag the `public/` folder to [app.netlify.com/drop](https://app.netlify.com/drop)
+See **[HANDOFF.md](HANDOFF.md)** for the non-technical how-to, account handoff checklist, and hosting limits.
 
 ---
 

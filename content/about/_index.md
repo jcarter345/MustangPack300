@@ -33,6 +33,7 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 - **When:** Monday nights at 6:00 PM
 - **Where:** United Methodist Church of the Good Shepherd (UMCGS), 10928 SW 15th St, Yukon, OK 73099
+- **Entrance:** Walk around to the back of the building. We meet inside the door under the awning.
 - **Chartered Organization:** United Methodist Church of the Good Shepherd
 
 ---
@@ -43,7 +44,7 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 Thinking about joining Pack 300? We welcome new Scouts at any point during the year!
 
-1. Visit our [BeAScout.org page](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724) to officially register online.
+1. Register online through {{< beascout "Pack 300's page on BeAScout.org" >}}.
 2. Contact our Cubmaster at the email above with any questions.
 3. Come to a meeting — visitors are always welcome!
 

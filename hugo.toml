@@ -47,6 +47,11 @@ summaryLength = 50
   charter_org      = "United Methodist Church of the Good Shepherd"
   bsa_council      = "Last Frontier Council"
 
+  # Where families should walk in (shown on the homepage "Come See Us" card and About page)
+  entrance_note    = "Park in the church lot and walk around to the back of the building. Our entrance is under the awning."
+  # Map shown under the entrance note (Google Maps embed, satellite view; no API key needed)
+  map_embed_url    = "https://maps.google.com/maps?q=10928+SW+15th+St+Yukon+OK+73099&t=k&z=19&output=embed"
+
   # Registration link (shown in "Get Involved" CTA section)
   beascout_url = "https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724"
 

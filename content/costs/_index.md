@@ -12,9 +12,9 @@ We want every family to have a clear picture of what Cub Scouting costs before t
 
 Scouting America charges a registration fee that covers national and council programs, insurance, and access to Scouting America facilities.
 
-**Cost for a youth to join: $179** (as listed on Pack 300's [BeAScout page](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724)).
+**Cost for a youth to join: $179** (as listed on {{< beascout "Pack 300's BeAScout page" >}}).
 
-Registration is paid online when you apply through [BeAScout.org](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724). Renewals are due each year in the fall.
+Registration is paid online when you apply through {{< beascout "BeAScout.org" >}}. Renewals are due each year in the fall.
 
 ---
 

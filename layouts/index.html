@@ -85,6 +85,14 @@
       <p class="visit-address">10928 SW 15th St, Yukon, OK 73099</p>
       <p class="visit-next"><strong>Next meeting:</strong> <span id="next-meeting-date">Monday nights at 6:00 PM</span></p>
       <p class="visit-note">Walk in most Monday nights during the school year. No forms, no commitment &mdash; just come see if it&rsquo;s right for your family.</p>
+      {{ with .Site.Params.entrance_note }}
+      <p class="visit-entrance"><strong>Where to enter:</strong> {{ . }}</p>
+      {{ end }}
+      {{ with .Site.Params.map_embed_url }}
+      <div class="visit-map">
+        <iframe src="{{ . }}" title="Map of the church and the back entrance" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      {{ end }}
       <a href="https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
     </div>
   </div>
