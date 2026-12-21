@@ -547,92 +547,6 @@ img { max-width: 100%; height: auto; display: block; }
 .about-content { max-width: 800px; margin: 2.5rem auto 4rem; }
 
 /* ============================================================
-   EVENTS / CALENDAR
-   ============================================================ */
-.calendar-wrapper {
-  margin: 2rem 0 1.5rem;
-}
-.cal-subscribe {
-  display: flex;
-  align-items: center;
-  gap: .75rem;
-  flex-wrap: wrap;
-  margin-bottom: 3rem;
-}
-.cal-subscribe-label {
-  font-size: .85rem;
-  font-weight: 600;
-  color: var(--warm-gray);
-  text-transform: uppercase;
-  letter-spacing: .06em;
-}
-.cal-subscribe-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: .45rem;
-  padding: .45rem 1rem;
-  border-radius: var(--radius);
-  font-family: 'Barlow Condensed', sans-serif;
-  font-weight: 800;
-  font-size: .95rem;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  transition: opacity var(--transition), transform var(--transition);
-  text-decoration: none;
-}
-.cal-subscribe-btn:hover { opacity: .85; transform: translateY(-1px); text-decoration: none; }
-.cal-subscribe-btn--google { background: var(--white); color: var(--dark-gray); border: 1px solid var(--tan); box-shadow: var(--shadow); }
-.cal-subscribe-btn--apple  { background: var(--dark-gray); color: var(--white); }
-.google-calendar {
-  width: 100%;
-  height: 700px;
-  border: none;
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-}
-.calendar-placeholder {
-  text-align: center;
-  background: var(--white);
-  border: 2px dashed var(--tan);
-  border-radius: var(--radius-lg);
-  padding: 3rem 2rem;
-  max-width: 600px;
-  margin: 0 auto;
-}
-.cal-icon { font-size: 3rem; display: block; margin-bottom: 1rem; }
-.calendar-placeholder h2 {
-  color: var(--blue);
-  margin-bottom: .5rem;
-  font-family: 'Barlow Condensed', sans-serif;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: .03em;
-}
-.calendar-placeholder p { color: var(--gray-600); margin: .5rem 0; font-size: .95rem; }
-.calendar-placeholder code {
-  background: var(--gray-100);
-  padding: .1em .4em;
-  border-radius: 4px;
-  font-size: .88em;
-}
-.calendar-placeholder details {
-  text-align: left;
-  margin-top: 1.25rem;
-  background: var(--light-tan);
-  border-radius: var(--radius);
-  padding: .75rem 1rem;
-}
-.calendar-placeholder summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--blue);
-  margin-bottom: .5rem;
-}
-.calendar-placeholder ol { margin-left: 1.25rem; font-size: .9rem; color: var(--gray-600); }
-.calendar-placeholder li { margin: .3rem 0; }
-.calendar-placeholder a { color: var(--blue); font-weight: 600; }
-
-/* ============================================================
    REFERENCES PAGE
    ============================================================ */
 .ref-category {
@@ -852,6 +766,7 @@ img { max-width: 100%; height: auto; display: block; }
   margin-bottom: 1rem;
 }
 .visit-next strong { color: var(--gold); }
+.visit-next a { color: var(--gold); font-weight: 700; text-decoration: underline; }
 .visit-note {
   color: var(--warm-gray);
   font-style: italic;
@@ -1060,7 +975,6 @@ img { max-width: 100%; height: auto; display: block; }
   .ref-grid   { grid-template-columns: 1fr; }
   .hero { padding: 2.5rem 0 2rem; }
   .post-full { margin: 1.5rem auto 3rem; }
-  .google-calendar { height: 450px; }
   .post-full-footer { flex-direction: column; align-items: flex-start; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-item { height: 160px; }

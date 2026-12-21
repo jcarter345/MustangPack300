@@ -33,17 +33,9 @@ Edit the new file in `content/posts/my-post-title.md`:
 
 ---
 
-## Configuring the Google Calendar
+## Updating the Meeting Schedule
 
-1. Open `hugo.toml`
-2. Find `calendar_embed_url`
-3. Replace the placeholder with your calendar's embed URL
-
-**Getting the embed URL:**
-- Google Calendar → Settings (⚙) → your calendar → *Integrate calendar*
-- Set the calendar to **Public**
-- Copy the `src="..."` value from the Embed code `<iframe>`
-- Paste it into `hugo.toml`
+Edit `content/events/_index.md` (the "When We Meet" page).
 
 ---
 
@@ -72,11 +64,11 @@ Edit `content/about/_index.md` — standard Markdown.
 
 ```
 p300Site/
-├── hugo.toml              ← site config, calendar URL, contact email
+├── hugo.toml              ← site config, address, contact email
 ├── content/
 │   ├── posts/             ← NEWS POSTS go here
 │   ├── about/_index.md    ← About page
-│   ├── events/_index.md   ← Events intro text
+│   ├── events/_index.md   ← "When We Meet" page
 │   └── references/        ← (auto-generated from data/)
 ├── data/
 │   └── references.yaml    ← reference links

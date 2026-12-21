@@ -31,7 +31,7 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 ## Meeting Information
 
-- **When:** Monday nights at 6:00 PM
+- **When:** Monday nights at 6:00 PM when there's school the next day ([full schedule](/events/))
 - **Where:** United Methodist Church of the Good Shepherd (UMCGS), 10928 SW 15th St, Yukon, OK 73099
 - **Entrance:** Walk around to the back of the building. Use the door by the big covered circle drive.
 - **Chartered Organization:** United Methodist Church of the Good Shepherd
@@ -65,7 +65,7 @@ Cub Scouts are organized into **dens** by grade level. Each den follows a rank p
 | Webelos | 4th Grade | Den leader and assistant den leader; may have a den chief |
 | Arrow of Light | 5th Grade | Bridges to Scouts BSA upon completion |
 
-The full pack meets **every Monday at 6:00 PM**. Individual dens may also schedule their own separate meetings. Lion and Tiger dens require a parent or adult partner to attend every den meeting alongside their Scout.
+The full pack meets **Monday school nights at 6:00 PM** (see [When We Meet](/events/)). Individual dens may also schedule their own separate meetings. Lion and Tiger dens require a parent or adult partner to attend every den meeting alongside their Scout.
 
 ---
 

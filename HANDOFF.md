@@ -21,7 +21,6 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | --- | --- | --- |
 | **GitHub** repo `jcarter345/MustangPack300` | Site content and hosting | Settings → Collaborators → add the new person. Long term: transfer the repo to a pack-owned GitHub account or organization (Settings → Transfer). |
 | **Namecheap** | Domain `mustangpack300.org`, DNS, and the `cubmaster@` email forward | Namecheap → Domain → *Push domain* to a pack-owned Namecheap account. Note the renewal date and turn on auto-renew. |
-| **Google Calendar** | The events calendar shown on the Events page | Share the calendar with the new maintainer ("Make changes and manage sharing"). |
 | **BeAScout / my.Scouting.org** | Registration link and pack listing | Managed by the Key 3 through Scouting America, not by the website. |
 
 > Tip: keep these on a **pack-owned email account** (e.g. a shared Gmail), not someone's personal email, so the next handoff is just a password change.
@@ -42,7 +41,7 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | About page, leadership table, meeting info | `content/about/_index.md` |
 | Costs & dues | `content/costs/_index.md` |
 | FAQ | `content/faq/_index.md` |
-| Events page intro | `content/events/_index.md` |
+| When We Meet (meeting schedule) | `content/events/_index.md` |
 | Reference links | `data/references.yaml` |
 | Address, meeting time, contact email, BeAScout link, entrance directions, map | `hugo.toml` (the `[params]` section) |
 
