@@ -90,6 +90,7 @@ p300Site/
 ├── layouts/               ← HTML templates
 ├── static/
 │   ├── css/style.css      ← all styles
+│   ├── files/             ← put PDFs here
 │   └── images/            ← put photos here
 ├── serve.bat              ← local dev server
 └── build.bat              ← production build

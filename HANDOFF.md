@@ -157,6 +157,23 @@ For one-off events. The page only opens from its link or QR code. It isn't on th
 2. Reference it in a page as `![Description of the photo](/images/your-file.jpg)`.
 3. Only post photos of Scouts with parent permission and **no full names** attached.
 
+### Share a PDF or flyer
+
+Best way: put the file on an event page (see above) and share that page's link or QR code. You can swap the file later without reprinting anything.
+
+**PDF**
+1. Open `static/files/` → **Add file** → **Upload files**. Use a simple name: lowercase, dashes, no spaces.
+2. Link to it from a page: `[Download the permission form (PDF)](/files/permission-form.pdf)`
+3. Or share it directly: `mustangpack300.org/files/permission-form.pdf`. Direct links don't get an automatic QR code.
+
+**Flyer image**
+1. Upload it to `static/images/` (under ~500 KB).
+2. Show it in a page with `![Description of the flyer](/images/flyer.jpg)`. Or make it the event's main image by adding `image: /images/flyer.jpg` under `title:` at the top of the file. It then also shows on the `/summer/` card and in link previews.
+
+- **Type the when, where, and what to bring on the page too.** Flyers are hard to read on phones and don't work with screen readers.
+- **To replace a file, upload the new one with the same name.** Existing links keep working.
+- **Never upload anything private:** no rosters, completed forms, medical info, or phone numbers. The repo is public, and deleted files stay in its history. Use a restricted Google Drive link instead.
+
 ### Change the Cubmaster / contact email
 - The site shows `cubmaster@mustangpack300.org`. That is a Namecheap forward. Change **where it forwards** in Namecheap (Domain List → Manage → Redirect Email). No website change needed.
 - Update the name in the leadership table in `content/about/_index.md`.
