@@ -46,7 +46,7 @@ Just walk in. No forms or commitment needed. A typical Monday night goes like th
 1. **Pack time:** everyone gathers for the flag ceremony and announcements, and sometimes a skit or a song.
 2. **Den time:** Scouts split into their dens by grade to work on Adventures. Visiting kids join the den for their grade.
 
-**Come ready to go outside:** closed-toe shoes, plus a jacket or sun protection depending on the weather. Lion and Tiger parents stay with their Scout, and all parents are welcome to stay.
+**Come ready to go outside:** closed-toe shoes, plus a jacket or sun protection depending on the weather. Lion and Tiger parents must stay with their Scout, and all parents are welcome to stay.
 
 ---
 
