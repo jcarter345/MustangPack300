@@ -20,7 +20,7 @@ summaryLength = 50
 
   # Location & meeting info (shown on homepage quick-facts strip)
   location         = "10928 SW 15th St, Yukon, OK 73099"
-  meeting_schedule = "Monday school nights, 6:00 PM"
+  meeting_schedule = "Monday school nights, 6–7 PM"
   charter_org      = "United Methodist Church of the Good Shepherd"
   bsa_council      = "Last Frontier Council"
 

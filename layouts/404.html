@@ -1,0 +1,24 @@
+{{ define "main" }}
+
+<div class="page-header">
+  <div class="container">
+    <h1 class="page-header-title">Oops! This trail doesn't go anywhere.</h1>
+  </div>
+</div>
+
+<div class="container">
+  <div class="prose about-content notfound">
+    <p>We couldn't find that page. It may have moved, or the link has a typo. Even the best Scouts take a wrong turn sometimes.</p>
+    <p>Try one of these instead:</p>
+    <div class="notfound-links">
+      <a href="/" class="btn btn-blue">Home</a>
+      <a href="/events/" class="btn btn-blue">When We Meet</a>
+      <a href="/faq/" class="btn btn-blue">FAQ</a>
+    </div>
+    {{ with .Site.Params.contact_email }}
+    <p>Still lost? Email the Cubmaster at <a href="mailto:{{ . }}">{{ . }}</a>.</p>
+    {{ end }}
+  </div>
+</div>
+
+{{ end }}

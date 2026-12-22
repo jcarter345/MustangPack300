@@ -10,6 +10,12 @@ A **den** is a small group of Scouts who are all in the same grade — typically
 
 ---
 
+**Can girls join?**
+
+Yes! Cub Scouting is open to **both boys and girls** in kindergarten through 5th grade. Questions about how dens are set up? Ask the Cubmaster.
+
+---
+
 **What rank will my child be in?**
 
 Rank is determined by your child's current grade in school:
@@ -30,6 +36,17 @@ If your child joins mid-year, they enter the rank for their current grade and wo
 **How often does the den meet?**
 
 Pack and den meetings are held **Monday nights from 6–7 PM when there's school the next day** (we follow the [Mustang Public Schools calendar](https://www.mustangps.org/explore/mps-calendar-pdf)), plus some weekend events and at least monthly in the summer. See [When We Meet](/events/). Individual dens may also schedule their own separate meetings — your den leader will share those details at the start of the program year.
+
+---
+
+**What happens at our first visit?**
+
+Just walk in. No forms or commitment needed. A typical Monday night goes like this:
+
+1. **Pack time:** everyone gathers for the flag ceremony and announcements, and sometimes a skit or a song.
+2. **Den time:** Scouts split into their dens by grade to work on Adventures. Visiting kids join the den for their grade.
+
+**Come ready to go outside:** closed-toe shoes, plus a jacket or sun protection depending on the weather. Lion and Tiger parents stay with their Scout, and all parents are welcome to stay.
 
 ---
 
@@ -61,7 +78,7 @@ No experience is needed — free training is available online at [my.Scouting.or
 
 It costs **$179** for a youth to join Scouting America (as listed on {{< beascout "Pack 300's BeAScout page" >}}). See [Costs & Dues](/costs/) for the full breakdown.
 
-Pack 300 also collects pack dues to cover awards, supplies, and activities — contact the pack for our current rate. Uniform and handbook costs vary; see [ScoutShop.org](https://www.scoutshop.org) for pricing. Financial assistance is available — ask the Cubmaster for information.
+Pack 300 also collects pack dues of **$20–$30 per semester** to cover awards, supplies, and activities. Uniform and handbook costs vary; see [ScoutShop.org](https://www.scoutshop.org) for pricing. Financial assistance is available — ask the Cubmaster for information.
 
 ---
 

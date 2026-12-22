@@ -1004,3 +1004,8 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-toggle { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
 /* Visible keyboard focus everywhere */
 a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* ---- 404 page ---- */
+.notfound { text-align: center; }
+.notfound-links { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: center; margin: 1.25rem 0 1.75rem; }
+.notfound-links .btn { text-decoration: none; color: var(--white); }

@@ -59,8 +59,8 @@ flowchart LR
 | Piece | Who holds the login today | If it lapses or the person leaves |
 | --- | --- | --- |
 | GitHub repos (`MustangPack300`, `MustangPack300-demo`) | jcarter345 | Nobody can edit the site. The live site stays up as-is. |
-| Namecheap domain and DNS | _fill in_ | **Site disappears** from mustangpack300.org and `cubmaster@` email stops. Keep auto-renew on. |
-| Namecheap email forward | _fill in_ | `cubmaster@` mail stops arriving or goes to the old Cubmaster. |
+| Namecheap domain and DNS | jcarter345 | **Site disappears** from mustangpack300.org and `cubmaster@` email stops. Keep auto-renew on. |
+| Namecheap email forward | jcarter345 | `cubmaster@` mail stops arriving or goes to the old Cubmaster. |
 | BeAScout listing | Pack Key 3, via Scouting America | Registration button points to stale info. Not a website fix. |
 | Google Maps | No account | Nothing to hand off. |
 
