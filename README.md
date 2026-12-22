@@ -118,3 +118,4 @@ See **[HANDOFF.md](HANDOFF.md)** for the non-technical how-to, account handoff c
 
 - **Fix `www.` subdomain:** `www.mustangpack300.org` is currently an HTTP-only Namecheap URL forward, so `https://www.` fails. In Namecheap DNS, replace it with a CNAME record `www` → `jcarter345.github.io`.
 - **Resident camp details (pinned for review):** the When We Meet page (`content/events/_index.md`) mentions the three-day summer resident camp in general terms. Decide whether to add the camp's name, a Last Frontier Council link, and when sign-ups usually open.
+- **Connect GoatCounter (site traffic):** the site has no analytics today. Create a free site at goatcounter.com with a pack-owned email, then add its script to `layouts/_default/baseof.html` for the live site only (not the demo). Add the login to the accounts table in `HANDOFF.md`. Optional: tag the QR code addresses so scans can be counted separately from shared links.
