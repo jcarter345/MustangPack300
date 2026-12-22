@@ -1,0 +1,48 @@
+{{ define "main" }}
+
+<div class="page-header">
+  <div class="container">
+    <h1 class="page-header-title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="page-header-desc">{{ . }}</div>{{ end }}
+  </div>
+</div>
+
+<div class="container">
+  {{- /* Soonest event first; pages without an event_date go last, A–Z */ -}}
+  {{ $dated := sort (where .RegularPages "Params.event_date" "ne" nil) "Params.event_date" }}
+  {{ $undated := (where .RegularPages "Params.event_date" nil).ByTitle }}
+  {{ $pages := $dated | append $undated }}
+  {{ if $pages }}
+  <div class="post-grid">
+    {{ range $pages }}
+    <article class="post-card">
+      {{ $title := .Title }}
+      {{ with .Params.image }}
+      <div class="post-card-img">
+        <img src="{{ . }}" alt="{{ $title }}" loading="lazy">
+      </div>
+      {{ end }}
+      <div class="post-card-body">
+        {{ with .Params.event_date }}
+        {{ $d := time.AsTime . }}
+        <div class="post-meta">
+          <time datetime="{{ $d.Format "2006-01-02" }}">{{ $d.Format "Monday, January 2, 2006" }}</time>
+        </div>
+        {{ end }}
+        <h2 class="post-card-title">
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </h2>
+        <p class="post-card-summary">{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify }}{{ end }}</p>
+        <a class="read-more" href="{{ .RelPermalink }}">Event details →</a>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+  {{ else }}
+  <div class="empty-state">
+    <p>No summer events posted yet — check back soon!</p>
+  </div>
+  {{ end }}
+</div>
+
+{{ end }}

@@ -136,7 +136,8 @@ For one-off events. The page only opens from its link or QR code. It isn't on th
    ```
    ---
    title: "Stomp Rockets"
-   description: "Short summary shown when the link is shared."
+   description: "Short summary shown on the summer page and when the link is shared."
+   event_date: 2027-07-05
    ---
    What we're doing.
 
@@ -146,6 +147,7 @@ For one-off events. The page only opens from its link or QR code. It isn't on th
 3. Commit to `main`. In about 2 minutes the page is at `mustangpack300.org/summer/stomp-rockets/`.
 4. Get the QR code: open `mustangpack300.org/summer/stomp-rockets/qr.png`, save the image, and put it on your flyer. Scan it before you print.
 
+- **All summer events:** `mustangpack300.org/summer/` lists every page in the folder automatically, soonest `event_date` first. It is hidden the same way. To take an event off the list, delete its file or set `draft: true` (its link and QR code stop working too).
 - **Don't rename the file after printing.** The QR code points to the file name. Editing the page is fine.
 - **Demo site QR codes point to the demo site.** Get the one for your flyer from the live site.
 - **Hidden is not private.** Anyone with the link can open it, so leave out phone numbers and Scouts' names.

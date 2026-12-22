@@ -39,6 +39,7 @@ Edit the new file in `content/posts/my-post-title.md`:
 hugo new summer/my-event.md
 ```
 
+- Index of all summer pages (automatic, sorted by `event_date`): `mustangpack300.org/summer/`
 - Page: `mustangpack300.org/summer/my-event/`
 - QR code (made automatically): `mustangpack300.org/summer/my-event/qr.png`
 
