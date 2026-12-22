@@ -33,6 +33,20 @@ Edit the new file in `content/posts/my-post-title.md`:
 
 ---
 
+## Adding an Unlisted Event Page (link or QR code only)
+
+```
+hugo new summer/my-event.md
+```
+
+- Index of all summer pages (automatic, sorted by `event_date`): `mustangpack300.org/summer/`
+- Page: `mustangpack300.org/summer/my-event/`
+- QR code (made automatically): `mustangpack300.org/summer/my-event/qr.png`
+
+Everything in `content/summer/` uses the news post template but stays out of the News page, RSS feed, sitemap, and search engines. The settings are in `content/summer/_index.md`. Unlisted is not private: anyone with the link can open the page.
+
+---
+
 ## Updating the Meeting Schedule
 
 Edit `content/events/_index.md` (the "When We Meet" page).
@@ -67,6 +81,7 @@ p300Site/
 ├── hugo.toml              ← site config, address, contact email
 ├── content/
 │   ├── posts/             ← NEWS POSTS go here
+│   ├── summer/            ← unlisted event pages (link/QR only)
 │   ├── about/_index.md    ← About page
 │   ├── events/_index.md   ← "When We Meet" page
 │   └── references/        ← (auto-generated from data/)
@@ -75,6 +90,7 @@ p300Site/
 ├── layouts/               ← HTML templates
 ├── static/
 │   ├── css/style.css      ← all styles
+│   ├── files/             ← put PDFs here
 │   └── images/            ← put photos here
 ├── serve.bat              ← local dev server
 └── build.bat              ← production build
@@ -102,3 +118,4 @@ See **[HANDOFF.md](HANDOFF.md)** for the non-technical how-to, account handoff c
 
 - **Fix `www.` subdomain:** `www.mustangpack300.org` is currently an HTTP-only Namecheap URL forward, so `https://www.` fails. In Namecheap DNS, replace it with a CNAME record `www` → `jcarter345.github.io`.
 - **Resident camp details (pinned for review):** the When We Meet page (`content/events/_index.md`) mentions the three-day summer resident camp in general terms. Decide whether to add the camp's name, a Last Frontier Council link, and when sign-ups usually open.
+- **Connect GoatCounter (site traffic):** the site has no analytics today. Create a free site at goatcounter.com with a pack-owned email, then add its script to `layouts/_default/baseof.html` for the live site only (not the demo). Add the login to the accounts table in `HANDOFF.md`. Optional: tag the QR code addresses so scans can be counted separately from shared links.

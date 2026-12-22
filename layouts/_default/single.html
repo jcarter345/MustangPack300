@@ -1,5 +1,12 @@
 {{ define "main" }}
 
+{{- /* Unlisted pages get a printable QR code at <page address>/qr.png */ -}}
+{{- if .Params.unlisted -}}
+  {{- $qr := images.QR .Permalink (dict "level" "quartile" "scale" 20) -}}
+  {{- $qr = $qr | resources.Copy (printf "%sqr.png" .RelPermalink) -}}
+  {{- $qr.Publish -}}
+{{- end }}
+
 <div class="page-header">
   <div class="container">
     <div class="breadcrumb">

@@ -58,7 +58,7 @@
   }
   </script>
   {{ end }}
-  {{- if eq hugo.Environment "demo" }}
+  {{- if or (eq hugo.Environment "demo") .Params.unlisted }}
   <meta name="robots" content="noindex, nofollow">
   {{- end }}
 </head>
