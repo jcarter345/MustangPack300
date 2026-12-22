@@ -49,6 +49,6 @@ Close out the summer with a Recycle Raingutter Regatta! Scouts build boats from 
 
 ---
 
-Questions? Email the Cubmaster or check the Events page for updates as each date gets closer. We can't wait to see you there — **Do Your Best!**
+Questions? Email the Cubmaster or watch for updates from your den leader as each date gets closer. We can't wait to see you there — **Do Your Best!**
 
 — *The Pack 300 Leadership Team*

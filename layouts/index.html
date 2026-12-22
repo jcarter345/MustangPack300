@@ -25,7 +25,7 @@
     <div class="facts-grid">
       <div class="fact">
         <span class="fact-label">Who Can Join</span>
-        <span class="fact-value">Grades K &ndash; 5</span>
+        <span class="fact-value">Boys &amp; girls, K &ndash; 5</span>
       </div>
       <div class="fact">
         <span class="fact-label">When We Meet</span>
@@ -80,28 +80,23 @@
   <div class="container">
     <div class="visit-card">
       <p class="visit-eyebrow">Visitors Always Welcome</p>
-      <h2 class="visit-headline">Monday Nights at 6:00 PM</h2>
+      <h2 class="visit-headline">Monday Nights, 6&ndash;7 PM</h2>
       <p class="visit-venue">United Methodist Church of the Good Shepherd</p>
       <p class="visit-address">10928 SW 15th St, Yukon, OK 73099</p>
-      <p class="visit-next"><strong>Next meeting:</strong> <span id="next-meeting-date">Monday nights at 6:00 PM</span></p>
-      <p class="visit-note">Walk in most Monday nights during the school year. No forms, no commitment &mdash; just come see if it&rsquo;s right for your family.</p>
-      <a href="https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
+      <p class="visit-next">Mondays when there&rsquo;s school the next day &middot; <a href="/events/">See when we meet</a></p>
+      <p class="visit-note">Walk in any Monday school night. No forms, no commitment &mdash; just come see if it&rsquo;s right for your family.</p>
+      {{ with .Site.Params.entrance_note }}
+      <p class="visit-entrance"><strong>Where to enter:</strong> {{ . }}</p>
+      {{ end }}
+      {{ with .Site.Params.entrance_coords }}
+      <div class="visit-map">
+        <iframe src="https://maps.google.com/maps?q={{ . }}&amp;t=k&amp;z=20&amp;output=embed" title="Map of the church and the back entrance" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      {{ end }}
+      <a href="{{ with .Site.Params.entrance_coords }}https://www.google.com/maps/dir/?api=1&amp;destination={{ . }}{{ else }}https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099{{ end }}" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
     </div>
   </div>
 </section>
-<script>
-  (function () {
-    var now = new Date();
-    var day = now.getDay(); // 0=Sun … 6=Sat
-    // If it's Monday before 6 PM, show tonight; otherwise find next Monday
-    var daysUntil = (day === 1 && now.getHours() < 18) ? 0 : (1 - day + 7) % 7 || 7;
-    var target = new Date(now);
-    target.setDate(now.getDate() + daysUntil);
-    var label = target.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
-    var el = document.getElementById('next-meeting-date');
-    if (el) el.textContent = label + ' at 6:00 PM';
-  })();
-</script>
 
 <!-- ======= REGISTER CTA ======= -->
 <section class="cta-section">

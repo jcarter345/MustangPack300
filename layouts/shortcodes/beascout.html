@@ -1,0 +1,3 @@
+{{- /* Link to Pack 300's BeAScout listing. URL lives in hugo.toml (beascout_url). Usage: {{< beascout >}} or {{< beascout "link text" >}} */ -}}
+<a href="{{ site.Params.beascout_url }}" target="_blank" rel="noopener">{{ with .Get 0 }}{{ . }}{{ else }}BeAScout.org{{ end }}</a>
+{{- /* trim */ -}}

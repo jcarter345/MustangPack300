@@ -58,10 +58,16 @@
   }
   </script>
   {{ end }}
+  {{- if eq hugo.Environment "demo" }}
+  <meta name="robots" content="noindex, nofollow">
+  {{- end }}
 </head>
 <body>
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  {{- if eq hugo.Environment "demo" }}
+  <div class="demo-banner" role="note">DEMO SITE &mdash; preview only, not the live site. Visit <a href="https://mustangpack300.org/">mustangpack300.org</a> for the real one.</div>
+  {{- end }}
 
   <!-- ======= HEADER ======= -->
   <header class="site-header">

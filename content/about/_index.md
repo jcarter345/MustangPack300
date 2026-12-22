@@ -25,14 +25,17 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 | Role | Name | Contact |
 | --- | --- | --- |
-| Cubmaster | David Sharp | [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) |
+| Cubmaster | David | [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) |
+| Committee Chair | Carrie | via the Cubmaster |
+| Chartered Organization Representative | Michael | via the Cubmaster |
 
 ---
 
 ## Meeting Information
 
-- **When:** Monday nights at 6:00 PM
+- **When:** Monday nights, 6–7 PM, when there's school the next day ([full schedule](/events/))
 - **Where:** United Methodist Church of the Good Shepherd (UMCGS), 10928 SW 15th St, Yukon, OK 73099
+- **Entrance:** Drive around to the parking lot in the back of the church. Enter through the door by the covered circle drive.
 - **Chartered Organization:** United Methodist Church of the Good Shepherd
 
 ---
@@ -43,11 +46,11 @@ To prepare young people to make ethical and moral choices over their lifetimes b
 
 Thinking about joining Pack 300? We welcome new Scouts at any point during the year!
 
-1. Visit our [BeAScout.org page](https://beascout.scouting.org/list/?zip=73099&program%5B%5D=pack&unitID=375724) to officially register online.
+1. Register online through {{< beascout "Pack 300's page on BeAScout.org" >}}.
 2. Contact our Cubmaster at the email above with any questions.
 3. Come to a meeting — visitors are always welcome!
 
-**Annual dues** cover registration fees, awards, and pack activities. Contact the pack for current rates.
+**Pack dues** are **$20–$30 per semester** and cover awards, supplies, and pack activities. See [Costs & Dues](/costs/) for the full breakdown.
 
 ---
 
@@ -64,7 +67,7 @@ Cub Scouts are organized into **dens** by grade level. Each den follows a rank p
 | Webelos | 4th Grade | Den leader and assistant den leader; may have a den chief |
 | Arrow of Light | 5th Grade | Bridges to Scouts BSA upon completion |
 
-The full pack meets **every Monday at 6:00 PM**. Individual dens may also schedule their own separate meetings. Lion and Tiger dens require a parent or adult partner to attend every den meeting alongside their Scout.
+The full pack meets **Monday school nights, 6–7 PM** (see [When We Meet](/events/)). Individual dens may also schedule their own separate meetings. Lion and Tiger dens require a parent or adult partner to attend every den meeting alongside their Scout.
 
 ---
 
