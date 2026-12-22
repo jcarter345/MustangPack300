@@ -33,6 +33,19 @@ Edit the new file in `content/posts/my-post-title.md`:
 
 ---
 
+## Adding an Unlisted Event Page (link or QR code only)
+
+```
+hugo new summer/my-event.md
+```
+
+- Page: `mustangpack300.org/summer/my-event/`
+- QR code (made automatically): `mustangpack300.org/summer/my-event/qr.png`
+
+Everything in `content/summer/` uses the news post template but stays out of the News page, RSS feed, sitemap, and search engines. The settings are in `content/summer/_index.md`. Unlisted is not private: anyone with the link can open the page.
+
+---
+
 ## Updating the Meeting Schedule
 
 Edit `content/events/_index.md` (the "When We Meet" page).
@@ -67,6 +80,7 @@ p300Site/
 ├── hugo.toml              ← site config, address, contact email
 ├── content/
 │   ├── posts/             ← NEWS POSTS go here
+│   ├── summer/            ← unlisted event pages (link/QR only)
 │   ├── about/_index.md    ← About page
 │   ├── events/_index.md   ← "When We Meet" page
 │   └── references/        ← (auto-generated from data/)

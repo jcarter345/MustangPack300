@@ -127,6 +127,29 @@ Use this for anything bigger than a typo, or when the committee should see it fi
    ```
 3. Commit to `main`.
 
+### Make an event page with a QR code (hidden from the site)
+
+For one-off events. The page only opens from its link or QR code. It isn't on the home page, menu, or News page, and search engines are told to skip it.
+
+1. Open `content/summer/` → **Add file** → **Create new file**.
+2. Name it like `stomp-rockets.md` (lowercase, dashes, no spaces) and paste:
+   ```
+   ---
+   title: "Stomp Rockets"
+   description: "Short summary shown when the link is shared."
+   ---
+   What we're doing.
+
+   - **When:** Monday, July 5 · 6:30–7:30 PM
+   - **Where:** Good Shepherd UMC, 10928 SW 15th St, Yukon, OK 73099
+   ```
+3. Commit to `main`. In about 2 minutes the page is at `mustangpack300.org/summer/stomp-rockets/`.
+4. Get the QR code: open `mustangpack300.org/summer/stomp-rockets/qr.png`, save the image, and put it on your flyer. Scan it before you print.
+
+- **Don't rename the file after printing.** The QR code points to the file name. Editing the page is fine.
+- **Demo site QR codes point to the demo site.** Get the one for your flyer from the live site.
+- **Hidden is not private.** Anyone with the link can open it, so leave out phone numbers and Scouts' names.
+
 ### Add or swap a photo
 1. Open `static/images/` → **Add file** → **Upload files**. Keep photos under ~500 KB (resize phone photos first).
 2. Reference it in a page as `![Description of the photo](/images/your-file.jpg)`.
