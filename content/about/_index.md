@@ -3,7 +3,7 @@ title: "About Pack 300"
 description: "Pack 300 is a group of Yukon and Mustang families with boys and girls in K–5. We meet Monday school nights at Good Shepherd Church in Yukon."
 ---
 
-![Cub Scout Pack 300 — join the adventure](/images/pack300-about.jpg)
+![Pack 300 families roasting marshmallows around a fire ring at an evening campout](/images/pack300-about.jpg)
 
 Pack 300 is a group of Yukon and Mustang families whose kids, boys and girls in kindergarten through 5th grade, get together on Monday nights to camp, build, explore, help their community, and make friends. We're all parents helping out, and no experience is needed: dens are built for beginners.
 

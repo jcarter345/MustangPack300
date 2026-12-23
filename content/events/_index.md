@@ -1,11 +1,11 @@
 ---
 title: "When We Meet"
-description: "When Cub Scout Pack 300 meets: Monday school nights, some weekends, and monthly through the summer."
+description: "When Cub Scout Pack 300 meets: any Monday school night, 6–7 PM, at Good Shepherd Church in Yukon, OK, plus some weekends and monthly through the summer."
 ---
 
 ## During the school year
 
-- **Any Monday school night, 6–7 PM** at United Methodist Church of the Good Shepherd, meaning any Monday when there's school the next day.
+- **Any Monday school night, 6–7 PM** at United Methodist Church of the Good Shepherd, meaning any Monday when there's school the next day. That includes Monday holidays like Labor Day, MLK Day, and Presidents' Day when Tuesday is a school day.
 - **No meeting** when Tuesday is a day off, such as fall break, winter break, spring break, or a teacher in-service day. We follow the [Mustang Public Schools calendar](https://www.mustangps.org/explore/mps-calendar-pdf): if Mustang schools are out on Tuesday, so are we.
 
 ## Weekends

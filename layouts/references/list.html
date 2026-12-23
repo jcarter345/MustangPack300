@@ -24,7 +24,7 @@
          {{ if ne .url "#" }}target="_blank" rel="noopener noreferrer"{{ end }}>
         <span class="ref-card-title">{{ .title }}</span>
         <span class="ref-card-desc">{{ .description }}</span>
-        {{ if ne .url "#" }}<span class="ref-card-ext" aria-hidden="true">↗</span>{{ end }}
+        {{ if ne .url "#" }}<span class="ref-card-ext" aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>{{ end }}
       </a>
       {{ end }}
     </div>

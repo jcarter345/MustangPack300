@@ -4,11 +4,8 @@
 <section class="hero">
   <div class="container">
     <div class="hero-content">
-      <img src="/images/CubScoutsLogo-nobg.png" alt="Cub Scout Pack {{ .Site.Params.pack_number }}" class="hero-logo">
-      <h1 class="hero-title">Cub Scout Pack {{ .Site.Params.pack_number }}</h1>
-      {{ with .Site.Params.area }}
-      <p class="hero-location">{{ . }}</p>
-      {{ end }}
+      <img src="/images/CubScoutsLogo-nobg.png" alt="" width="240" height="240" class="hero-logo">
+      <h1 class="hero-title">Cub Scout Pack {{ .Site.Params.pack_number }}{{ with .Site.Params.area }} <span class="hero-location">{{ . }}</span>{{ end }}</h1>
       <p class="hero-tagline">{{ .Site.Params.hero_headline }}</p>
       <p class="hero-welcome">Boys and girls welcome. No forms, no commitment &mdash; just walk in.</p>
       <div class="hero-cta-group">
@@ -57,19 +54,19 @@
 <section class="photo-gallery" aria-label="Pack activities">
   <div class="gallery-grid">
     <div class="gallery-item">
-      <img src="/images/193A8987-photo-CSBC.jpg" alt="Scouts making s'mores at a campfire" loading="lazy">
+      <img src="/images/193A8987-photo-CSBC.jpg" alt="Scouts making s'mores at a campfire" width="962" height="640" loading="lazy" decoding="async">
       <div class="gallery-caption">Campfires, s&rsquo;mores, and memories</div>
     </div>
     <div class="gallery-item">
-      <img src="/images/20231227-13-55-12-10-photo-CSBC.jpg" alt="Pack community service project" loading="lazy">
+      <img src="/images/20231227-13-55-12-10-photo-CSBC.jpg" alt="Cub Scouts in uniform carrying bags of donated food to a truck" width="959" height="640" loading="lazy" decoding="async">
       <div class="gallery-caption">Scouts who do something bigger than themselves</div>
     </div>
     <div class="gallery-item">
-      <img src="/images/Full-SizedJPEG-40_photo_CSBC.jpg" alt="Pinewood Derby race day" loading="lazy">
+      <img src="/images/Full-SizedJPEG-40_photo_CSBC.jpg" alt="Pinewood Derby race day" width="960" height="640" loading="lazy" decoding="async">
       <div class="gallery-caption">Their car, their rules, their trophy</div>
     </div>
     <div class="gallery-item">
-      <img src="/images/pack300-camp-setup.jpg" alt="Scout learning to set up camp" loading="lazy">
+      <img src="/images/pack300-camp-setup.jpg" alt="Scouts and a parent setting up a tent" width="640" height="853" loading="lazy" decoding="async">
       <div class="gallery-caption">Learning to camp, one knot at a time</div>
     </div>
   </div>
@@ -93,7 +90,7 @@
         <iframe src="https://maps.google.com/maps?q={{ . }}&amp;t=k&amp;z=20&amp;output=embed" title="Map of the church and the back entrance" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       {{ end }}
-      <a href="{{ with .Site.Params.entrance_coords }}https://www.google.com/maps/dir/?api=1&amp;destination={{ . }}{{ else }}https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099{{ end }}" class="btn btn-blue" target="_blank" rel="noopener">Get Directions</a>
+      <a href="{{ with .Site.Params.entrance_coords }}https://www.google.com/maps/dir/?api=1&amp;destination={{ . }}{{ else }}https://maps.google.com/?q=10928+SW+15th+St+Yukon+OK+73099{{ end }}" class="btn btn-blue" target="_blank" rel="noopener">Get Directions<span class="visually-hidden"> (opens in new tab)</span></a>
     </div>
   </div>
 </section>
@@ -105,7 +102,7 @@
     <p class="cta-desc">Your first 3&ndash;4 visits are free. To keep coming, register online: $179 a year for Scouting America plus $20&ndash;$30 a semester in pack dues. Financial help is available. <a href="/costs/">See all costs</a></p>
     <div class="cta-buttons">
       <a href="{{ .Site.Params.beascout_url }}" class="btn btn-gold" target="_blank" rel="noopener">
-        Register at BeAScout
+        Register at BeAScout<span class="visually-hidden"> (opens in new tab)</span>
       </a>
       {{ with .Site.Params.contact_email }}
       <a href="mailto:{{ . }}" class="btn btn-outline">Email the Cubmaster</a>
