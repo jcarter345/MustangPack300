@@ -184,6 +184,31 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--blue);
   background: var(--gold);
 }
+/* "Visit Us" call-to-action in the menu */
+.nav-list a.nav-cta {
+  color: var(--blue);
+  background: var(--gold);
+  margin-left: .35rem;
+}
+.nav-list a.nav-cta:hover,
+.nav-list a.nav-cta:focus-visible {
+  color: var(--blue);
+  background: var(--white);
+}
+@media (max-width: 680px) {
+  .nav-list a.nav-cta { margin: .35rem 0 0; text-align: center; }
+}
+
+/* Shared "come visit" block at the end of inner pages */
+.visit-callout {
+  margin: 2.5rem 0 1rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 5px solid var(--gold);
+  background: rgba(253,193,22,.12);
+  border-radius: var(--radius);
+}
+.visit-callout p { margin: 0 0 .4rem; }
+.visit-callout p:last-child { margin-bottom: 0; }
 
 /* Hamburger */
 .nav-toggle {
@@ -932,6 +957,7 @@ img { max-width: 100%; height: auto; display: block; }
   margin: 0 auto 2rem;
   font-size: 1rem;
 }
+.cta-desc a { color: var(--gold); text-decoration: underline; }
 .cta-buttons {
   display: flex;
   gap: 1rem;

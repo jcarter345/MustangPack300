@@ -22,7 +22,7 @@ Come hang out with your friends! Join us for a relaxed evening at the Good Sheph
 - **Activities:** Scavenger hunt, playground time, and popsicles
 - **No RSVP needed** — just show up!
 
-Wear play clothes and closed-toe shoes. Bring a water bottle. Questions? Contact John Carter (Den Leader) via band.
+Wear play clothes and closed-toe shoes. Bring a water bottle. Questions? Contact John Carter (Den Leader) through the pack's BAND app.
 
 ### July 6 — Stomp Rockets
 
@@ -31,9 +31,9 @@ We're launching into summer with stomp rockets! Scouts will build and blast off 
 - **When:** Monday, July 6 · 6:30–7:30 PM
 - **Where:** Location coming soon
 
-### August 3 — Recycle Raingutter Regatta
+### August 3 — Recycled Raingutter Regatta
 
-Close out the summer with a Recycle Raingutter Regatta! Scouts build boats from recycled materials and race them down the gutter.
+Close out the summer with a Recycled Raingutter Regatta! Scouts build boats from recycled materials and race them down a rain gutter.
 
 - **When:** Monday, August 3 · 6:30–7:30 PM
 - **Where:** Location coming soon
@@ -43,7 +43,7 @@ Close out the summer with a Recycle Raingutter Regatta! Scouts build boats from 
 ## What to Bring
 
 - Water bottle
-- Play clothes and closed-toe shoes (June 1)
+- Play clothes and closed-toe shoes
 - Sunscreen
 - A great attitude and a sense of adventure!
 

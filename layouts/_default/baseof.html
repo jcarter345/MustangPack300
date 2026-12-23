@@ -89,10 +89,10 @@
           <ul class="nav-list" id="nav-list">
             {{ range .Site.Menus.main }}
             <li>
+              {{ $active := or (eq $.RelPermalink .URL) (and (eq .URL "/") $.IsHome) }}
               <a href="{{ .URL }}"
-                 {{ if or (eq $.RelPermalink .URL) (and (eq .URL "/") $.IsHome) }}
-                   class="active" aria-current="page"
-                 {{ end }}>
+                 {{ with (delimit (slice (cond $active "active" "") (.Params.class | default "")) " " | strings.TrimSpace) }}class="{{ . }}"{{ end }}
+                 {{ if $active }}aria-current="page"{{ end }}>
                 {{ .Name }}
               </a>
             </li>
