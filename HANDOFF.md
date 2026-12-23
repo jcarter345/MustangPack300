@@ -113,6 +113,8 @@ Use this for anything bigger than a typo, or when the committee should see it fi
 > The demo shows **one branch at a time**: whichever was deployed last.
 
 ### Post a news item
+> The News page is turned off until there's a first post. When you publish one, also delete the `build:` lines in `content/posts/_index.md` (see the note in that file).
+
 1. Open `content/posts/` → **Add file** → **Create new file**.
 2. Name it like `pinewood-derby-2027.md` and paste:
    ```

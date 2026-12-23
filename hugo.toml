@@ -4,6 +4,8 @@ baseURL = "https://mustangpack300.org/"
 languageCode = "en-us"
 title = "Cub Scout Pack 300 | Yukon & Mustang, OK"
 enableRobotsTXT = true
+# No category/tag pages (turn back on by deleting this line if posts start using them)
+disableKinds = ["taxonomy", "term"]
 
 # Enable content section summaries
 summaryLength = 50

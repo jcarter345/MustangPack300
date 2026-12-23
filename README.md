@@ -20,6 +20,8 @@ build.bat            # → output goes to /public/
 
 ## Adding a News Post
 
+> The News page (`/posts/`) is turned off until the first post. When you publish one, delete the `build:` lines in `content/posts/_index.md`.
+
 ```
 # From the site root:
 hugo new posts/my-post-title.md

@@ -68,7 +68,7 @@ Den time is for earning **[Adventures](https://www.scouting.org/programs/cub-sco
 
 - **Younger siblings** are welcome as long as a parent or guardian is there to look after them. There's plenty of room to wait.
 - **Kids in K–5** who want to take part in activities need to join, the same as their brother or sister.
-- **Older siblings** (middle and high school) should check out our related troop, [Troop 300](https://www.yukontroop300.com/), which meets right after us from 7:15 to 8:15 PM.
+- **Older siblings** (middle and high school) should check out our related troop, [Troop 300](https://beascout.scouting.org/units/d5d52dcf-80cb-4215-a25a-1dbe1a9d2a67), which meets right after us from 7:15 to 8:15 PM.
 
 ### How will we get updates?
 
