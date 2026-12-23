@@ -46,7 +46,7 @@ summaryLength = 50
   # Site traffic stats (GoatCounter, free, no cookies). Put the site code from goatcounter.com
   # here, e.g. "pack300" for https://pack300.goatcounter.com. Leave blank to turn stats off.
   # Only counts on the live site: never on the demo or when previewing locally.
-  goatcounter = ""
+  goatcounter = "mustangpack300"
 
 [menus]
   [[menus.main]]
