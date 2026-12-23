@@ -41,7 +41,7 @@ The pack is fully co-ed. Scouts are grouped into **dens** (small groups of kids 
 | Tiger | 1st grade | A parent or guardian stays with their Scout at every meeting |
 | Wolf | 2nd grade | Parents welcome to stay |
 | Bear | 3rd grade | Parents welcome to stay |
-| Webelos | 4th grade | Parents welcome to stay; an older Scout may help as a den chief |
+| Webelos | 4th grade | Parents welcome to stay |
 | Arrow of Light | 5th grade | Final Cub Scout year, then on to a Scouts BSA troop (ages 11–17) |
 
 ---
