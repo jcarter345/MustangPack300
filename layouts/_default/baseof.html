@@ -61,6 +61,9 @@
   {{- if or (eq hugo.Environment "demo") .Params.unlisted }}
   <meta name="robots" content="noindex, nofollow">
   {{- end }}
+  {{- with .Site.Params.goatcounter }}{{ if eq hugo.Environment "production" }}
+  <script data-goatcounter="https://{{ . }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  {{- end }}{{ end }}
 </head>
 <body>
 

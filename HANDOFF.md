@@ -75,6 +75,7 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | **GitHub** repo `jcarter345/MustangPack300` | Site content and hosting | Settings → Collaborators → add the new person. Long term: transfer the repo to a pack-owned GitHub account or organization (Settings → Transfer). |
 | **GitHub** repo `jcarter345/MustangPack300-demo` | The demo/preview site | Same as above. Transfer it together with the main repo. |
 | **Namecheap** | Domain `mustangpack300.org`, DNS, and the `cubmaster@` email forward | Namecheap → Domain → *Push domain* to a pack-owned Namecheap account. Note the renewal date and turn on auto-renew. |
+| **GoatCounter** (once set up) | Site traffic stats | Settings → Users → add the new person, or change the account's email to a pack-owned one. |
 | **BeAScout / my.Scouting.org** | Registration link and pack listing | Managed by the Key 3 through Scouting America, not by the website. |
 
 > Tip: keep these on a **pack-owned email account** (e.g. a shared Gmail), not someone's personal email, so the next handoff is just a password change.
