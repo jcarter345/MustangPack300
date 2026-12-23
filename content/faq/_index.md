@@ -17,7 +17,7 @@ Just walk in any Monday school night, 6–7 PM. No forms or commitment needed. A
 
 ### My child (or I) has never done anything like this. Is that OK?
 
-Absolutely. No camping or outdoor experience is needed, for kids or parents. Dens are built for beginners, and everyone learns together.
+Yes. No camping or outdoor experience is needed, for kids or parents. Dens are built for beginners, and everyone learns together.
 
 ### Can girls join?
 
@@ -29,7 +29,7 @@ No. Our meeting place, United Methodist Church of the Good Shepherd, sponsors th
 
 ### What rank will my child be in?
 
-It depends on their current grade in school:
+Your child's rank is based on their current grade in school:
 
 | Rank | Grade |
 | --- | --- |
@@ -66,8 +66,10 @@ Den time is for earning **[Adventures](https://www.scouting.org/programs/cub-sco
 
 ### Can siblings come along?
 
-- **Younger siblings** are welcome as long as a parent or guardian is there to look after them. There's plenty of room to wait.
-- **Kids in K–5** who want to take part in activities need to join, the same as their brother or sister.
+Yes, bring the whole family.
+
+- **Younger siblings** can't join until kindergarten, but they're welcome to come along, whether that's a baby in a stroller or a 3-year-old with a coloring book. A parent or guardian stays with them. We'll include them in activities when we can, though it depends on the activity.
+- **Brothers and sisters in K–5** can visit like any new Scout. If they want to keep taking part after 3–4 visits, they register too.
 - **Older siblings** (middle and high school) should check out our related troop, [Troop 300](https://beascout.scouting.org/units/d5d52dcf-80cb-4215-a25a-1dbe1a9d2a67), which meets right after us from 7:15 to 8:15 PM.
 
 ### How will we get updates?

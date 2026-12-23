@@ -5,7 +5,7 @@ description: "Pack 300 is a group of Yukon and Mustang families with boys and gi
 
 ![Pack 300 families roasting marshmallows around a fire ring at an evening campout](/images/pack300-about.jpg)
 
-Pack 300 is a group of Yukon and Mustang families whose kids, boys and girls in kindergarten through 5th grade, get together on Monday nights to camp, build, explore, help their community, and make friends. We're all parents helping out, and no experience is needed: dens are built for beginners.
+Pack 300 is a group of Yukon and Mustang families whose kids, boys and girls in kindergarten through 5th grade, get together on Monday nights to camp, build, explore, help their community, and make friends. No experience is needed: dens are built for beginners.
 
 <!--more-->
 
@@ -43,8 +43,6 @@ The pack is fully co-ed. Scouts are grouped into **dens** (small groups of kids 
 | Bear | 3rd grade | Parents welcome to stay |
 | Webelos | 4th grade | Parents welcome to stay; an older Scout may help as a den chief |
 | Arrow of Light | 5th grade | Final Cub Scout year, then on to a Scouts BSA troop (ages 11–17) |
-
-The whole pack, all the dens together, meets **any Monday school night, 6–7 PM** (see [When We Meet](/events/)).
 
 ---
 
