@@ -1,6 +1,6 @@
 ---
-title: "Stomp Rockets (Sample)"
-draft: false
+title: "Sample Event (Draft)"
+draft: true
 description: "Build and blast off your own stomp rocket with Cub Scout Pack 300."
 ---
 

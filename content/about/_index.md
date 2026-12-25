@@ -1,98 +1,93 @@
 ---
 title: "About Pack 300"
-description: "Learn about Cub Scout Pack 300"
+description: "Pack 300 is a group of Yukon and Mustang families with boys and girls in K–5. We meet Monday school nights at Good Shepherd Church in Yukon."
 ---
 
-![Cub Scout Pack 300 — join the adventure](/images/pack300-about.jpg)
+![Pack 300 families roasting marshmallows around a fire ring at an evening campout](/images/pack300-about.jpg)
 
-Cub Scout Pack 300 is a proud unit of **Scouting America**, dedicated to helping young people develop character, citizenship, and a love of the outdoors.
+Pack 300 is a group of Yukon and Mustang families whose kids, boys and girls in kindergarten through 5th grade, get together on Monday nights to camp, build, explore, help their community, and make friends. No experience is needed: dens are built for beginners.
 
-We serve youth from **Kindergarten through 5th grade** (Lions through Arrow of Light), meeting regularly to earn adventures, work on service projects, and build friendships that last a lifetime.
-
----
-
-## Our Mission
-
-To prepare young people to make ethical and moral choices over their lifetimes by instilling in them the values of the **Scout Oath** and **Scout Law**.
-
-> **Scout Oath:** On my honor, I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
->
-> **Scout Law:** A Scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.
+<!--more-->
 
 ---
 
-## Pack Leadership
+## When and where we meet
 
-| Role | Name | Contact |
-| --- | --- | --- |
-| Cubmaster | David | [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) |
-| Committee Chair | Carrie | via the Cubmaster |
-| Chartered Organization Representative | Michael | via the Cubmaster |
-
----
-
-## Meeting Information
-
-- **When:** Monday nights, 6–7 PM, when there's school the next day ([full schedule](/events/))
-- **Where:** United Methodist Church of the Good Shepherd (UMCGS), 10928 SW 15th St, Yukon, OK 73099
+- **When:** Any Monday school night, 6–7 PM. We follow the Mustang Public Schools calendar. ([Full schedule](/events/))
+- **Where:** United Methodist Church of the Good Shepherd, 10928 SW 15th St, Yukon, OK 73099
 - **Entrance:** Drive around to the parking lot in the back of the church. Enter through the door by the covered circle drive.
-- **Chartered Organization:** United Methodist Church of the Good Shepherd
 
 ---
 
 ## Joining Pack 300
 
-![Cub Scouts serving their community (Scouting America photo)](/images/20231227-13-55-12-10-photo-CSBC.jpg)
+New Scouts can join at any time during the year.
 
-Thinking about joining Pack 300? We welcome new Scouts at any point during the year!
+1. **Visit a Monday meeting.** No forms needed. Your child joins the den for their grade that night.
+2. **Ask questions** anytime at [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org).
+3. **Register after 3–4 visits** on {{< beascout "Pack 300's page on BeAScout.org" >}} if your family decides to stay.
 
-1. Register online through {{< beascout "Pack 300's page on BeAScout.org" >}}.
-2. Contact our Cubmaster at the email above with any questions.
-3. Come to a meeting — visitors are always welcome!
-
-**Pack dues** are **$20–$30 per semester** and cover awards, supplies, and pack activities. See [Costs & Dues](/costs/) for the full breakdown.
+**Cost:** $179 a year for Scouting America registration plus $20–$30 a semester in pack dues. Financial help is available. See [Costs & Dues](/costs/) for the full picture.
 
 ---
 
-## Ranks & Dens
+## Ranks and dens
 
-Cub Scouts are organized into **dens** by grade level. Each den follows a rank program matched to their age and school year.
+The pack is fully co-ed. Scouts are grouped into **dens** (small groups of kids in the same grade) made up of boys and girls. Each grade has its own rank name:
 
-| Rank | Grade | Notes |
+| Rank | Grade | What parents should know |
 | --- | --- | --- |
-| Lion | Kindergarten | Adult partner required at every meeting; max 8 Scouts |
-| Tiger | 1st Grade | Adult partner required at every meeting; max 8 Scouts |
-| Wolf | 2nd Grade | Den leader and assistant den leader |
-| Bear | 3rd Grade | Den leader and assistant den leader |
-| Webelos | 4th Grade | Den leader and assistant den leader; may have a den chief |
-| Arrow of Light | 5th Grade | Bridges to Scouts BSA upon completion |
-
-The full pack meets **Monday school nights, 6–7 PM** (see [When We Meet](/events/)). Individual dens may also schedule their own separate meetings. Lion and Tiger dens require a parent or adult partner to attend every den meeting alongside their Scout.
+| Lion | Kindergarten | A parent or guardian stays with their Scout at every meeting |
+| Tiger | 1st grade | A parent or guardian stays with their Scout at every meeting |
+| Wolf | 2nd grade | Parents welcome to stay |
+| Bear | 3rd grade | Parents welcome to stay |
+| Webelos | 4th grade | Parents welcome to stay |
+| Arrow of Light | 5th grade | Final Cub Scout year, then on to a Scouts BSA troop (ages 11–17) |
 
 ---
 
-## Pack Activities
+## What we do
 
-Pack 300 gathers throughout the year for events that build skills, friendships, and community pride:
-
-- **Pinewood Derby** — Scouts (with family help) design, build, and race a regulation wood car
-- **Blue and Gold Banquet** — Cub Scouting's annual birthday celebration, held each February
-- **Camping** — overnight camp-outs and day camp opportunities through the year
-- **Service Projects** — food drives, conservation work, and neighborhood community activities
-- **Field Trips and Special Outings** — museums, fire stations, sporting events, and more
+- **Pinewood Derby:** Scouts build and race their own small wooden car, with family help
+- **Blue and Gold Banquet:** a family dinner and awards night each February, celebrating Cub Scouting's birthday
+- **Campouts:** overnight family campouts and day camps through the year
+- **Service projects:** food drives, conservation work, and helping our neighborhood
+- **Field trips:** museums, fire stations, sporting events, and more
 
 ---
 
-## Get Involved
+## Our mission
 
-Cub Scouting works best when families are active partners. Here are a few ways to plug in:
+Scouting America's mission is to prepare young people to make ethical and moral choices over their lifetimes by instilling in them the values of the **Scout Oath** and **Scout Law**.
 
-**Volunteer roles** open to interested parents and guardians:
+> **Scout Oath:** On my honor, I will do my best to do my duty to God and my country and to obey the Scout Law; to help other people at all times; to keep myself physically strong, mentally awake, and morally straight.
+>
+> **Scout Law:** A Scout is trustworthy, loyal, helpful, friendly, courteous, kind, obedient, cheerful, thrifty, brave, clean, and reverent.
+
+Pack 300 is sponsored by United Methodist Church of the Good Shepherd (our chartered organization) and is part of **Last Frontier Council**, our regional Scouting office. Church membership is not required. Families of all backgrounds are welcome.
+
+---
+
+## Pack leadership
+
+| Role | Name | Contact |
+| --- | --- | --- |
+| Cubmaster | David | [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) |
+| Committee Chair | Carrie | via the Cubmaster |
+| Chartered Organization Representative (our link to the church) | Michael | via the Cubmaster |
+
+---
+
+## Get involved
+
+We're all just parents helping out. We have enough volunteers to keep things running, and every extra pair of hands makes the work lighter. Pitch in however suits you: help at one event, or step into a role such as:
 
 - Den Leader or Assistant Den Leader
-- Cubmaster or Assistant Cubmaster
+- Assistant Cubmaster
 - Committee Chair, Advancement Chair, or Treasurer
 
-Training for all roles is available free at [my.Scouting.org](https://my.scouting.org). Youth Protection training is required for all registered adult leaders and takes about 90 minutes online.
+Training is free and online at [my.Scouting.org](https://my.scouting.org). Registered adult leaders also take Youth Protection training, about 90 minutes online.
 
-**Track your Scout's progress** with the free **Scouting** app (available on Apple and Android) or at [Scoutbook](https://scoutbook.scouting.org). Both tools let parents log completed adventure requirements and view upcoming activities.
+**Track your Scout's progress** with the free **Scouting** app (Apple and Android) or at [Scoutbook](https://scoutbook.scouting.org). Both let parents record completed Adventures (the activities for each rank) and see upcoming events.
+
+{{< visit >}}

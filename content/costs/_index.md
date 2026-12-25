@@ -1,55 +1,68 @@
 ---
 title: "Costs & Dues"
-description: "What it costs to join Cub Scout Pack 300 — registration, dues, uniforms, and camps."
+description: "What Cub Scouting with Pack 300 costs: $179 a year registration, $20–$30 a semester in pack dues, plus uniform and optional camping. Financial help is available."
 layout: "single"
 ---
 
-We want every family to have a clear picture of what Cub Scouting costs before they sign up. Here's a full breakdown.
+Your **first 3–4 visits are free**, so you can see if it's a fit. If your family decides to stay, register online after that to keep coming.
+
+## Costs at a glance
+
+| What | Cost | When |
+| --- | --- | --- |
+| Scouting America registration | **$179** | Once a year |
+| Pack dues | **$20–$30** | Each semester (prorated if you join mid-semester) |
+| Uniform and handbook | About **$150 new**, much less second-hand | Not needed right away |
+| Pack campout | About $10–$20 per person | Optional, a few times a year |
+| Council camping event | About $30–$40 per person | Optional |
+| Summer resident camp | About $100 per person | Optional |
+
+**First-year total:** about $220–$240 for registration and dues. The uniform and camping are extra, and you can spread them out.
+
+**Need help with the cost?** It's available. See [Help with costs](#help-with-costs) below, or email the Cubmaster privately at [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org).
 
 ---
 
-## Scouting America Registration
+## Scouting America registration: $179 a year
 
-Scouting America charges a registration fee that covers national and council programs, insurance, and access to Scouting America facilities.
+This covers national and council fees (Scouting America and Last Frontier Council, our regional Scouting office), including insurance. You pay it online when you register through {{< beascout "Pack 300's page on BeAScout.org" >}}, and it renews once a year.
 
-**Cost for a youth to join: $179** (as listed on {{< beascout "Pack 300's BeAScout page" >}}).
+## Pack dues: $20–$30 a semester
 
-Registration is paid online when you apply through {{< beascout "BeAScout.org" >}}. Registration renews once a year.
+Pack dues stay with Pack 300 and pay for rank patches, awards, den supplies, and pack events. If you join partway through a semester, dues are prorated.
 
----
+## Uniform and handbook: about $150 new
 
-## Pack Dues
+Your child doesn't need a uniform right away, so take your time. New, expect roughly:
 
-Pack 300 collects dues each semester to cover rank patches, awards, den supplies, and pack-wide event costs. Current rate is **$20–$30 per semester**.
+- **Shirt:** $30–$40 (color depends on rank)
+- **Pants or shorts, belt, neckerchief, and slide:** about $40–$60 more
+- **Handbook:** about $15 (one per rank year)
 
----
+**Buy second-hand first.** Families pass down uniforms all the time, so ask at a meeting before you buy new. New gear is sold at [Meinders Scout Shop](https://www.google.com/maps/search/?api=1&query=Meinders+Scout+Shop+Oklahoma+City) in Oklahoma City and at [ScoutShop.org](https://www.scoutshop.org).
 
-## Uniform
+## Camping and events
 
-The uniform is one of the methods of Scouting: it helps Scouts feel part of the team and gives them a place to show off what they've earned. Your child won't need one right away, so take your time. When you're ready, here's roughly what to expect:
+Most pack events are free or low-cost. Camping is optional and priced to cover food and campsite fees. Prices vary by trip; these are typical:
 
-- **Shirt** — $30–$40 (rank-specific color)
-- **Pants/shorts, belt, neckerchief, and slide** — ~$40–$60 additional
-- **Handbook** — ~$15 (one per rank year)
+- **Pack campout:** about $10–$20 per person
+- **Council camping event:** about $30–$40 per person
+- **Summer resident camp:** about $100 per person
 
-Official gear is sold at [Meinders Scout Shop](https://www.google.com/maps/search/?api=1&query=Meinders+Scout+Shop+Oklahoma+City) (Oklahoma City) and at [ScoutShop.org](https://www.scoutshop.org). Second-hand uniforms are often available through the pack — ask at a meeting before buying new.
-
----
-
-## Camping & Events
-
-Most pack events are low-cost or free. Camping trips are priced to cover meals and site fees only — typically **$20–$40 per person** per outing, paid before the trip. Summer and resident camps through Last Frontier Council have their own registration fees, which vary by program.
-
-We announce event costs well in advance so families can plan ahead.
+We share costs well ahead of time so families can plan.
 
 ---
 
-## Fundraising
+## Help with costs
 
-Pack 300 participates in fundraising each fall. Scouts who participate can earn credit applied to their own scout account — offsetting dues, camp fees, or Scout Shop purchases. No Scout is required to fundraise, but it's a great way to reduce out-of-pocket costs for the year.
+No family should miss out on Cub Scouting because of cost. Here's how families bring it down:
 
----
+- **Registration discounts:** Scouting America and Last Frontier Council usually offer discounts. Ask us how to apply.
+- **Prorated dues:** join mid-semester and pay only for the part you're here for.
+- **Camperships (camp scholarships):** available for camping events.
+- **Fundraising:** Scouts can take part in pack fundraisers to earn money toward their own costs, like dues, camp, and uniforms. It's never required.
+- **Second-hand uniforms:** ask at a meeting.
 
-## Financial Assistance
+Questions? Email the Cubmaster privately at [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org). We'll work something out.
 
-No family should sit out Cub Scouting because of cost. **Last Frontier Council** offers camperships and financial assistance. Pack 300 may also have limited funds available. Reach out confidentially to the Cubmaster at [cubmaster@mustangpack300.org](mailto:cubmaster@mustangpack300.org) — we'll work something out.
+{{< visit >}}

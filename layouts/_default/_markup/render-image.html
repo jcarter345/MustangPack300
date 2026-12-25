@@ -1,0 +1,5 @@
+{{- /* Markdown images: lazy-load and add width/height (from the file in static/) so the page doesn't jump while loading. */ -}}
+{{- $src := .Destination -}}
+{{- $path := printf "static%s" $src -}}
+<img src="{{ $src | safeURL }}" alt="{{ .Text }}"{{ if and (hasPrefix $src "/") (fileExists $path) }}{{ with imageConfig $path }} width="{{ .Width }}" height="{{ .Height }}"{{ end }}{{ end }} loading="lazy" decoding="async">
+{{- /* trim */ -}}

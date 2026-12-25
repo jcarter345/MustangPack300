@@ -75,6 +75,7 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | **GitHub** repo `jcarter345/MustangPack300` | Site content and hosting | Settings → Collaborators → add the new person. Long term: transfer the repo to a pack-owned GitHub account or organization (Settings → Transfer). |
 | **GitHub** repo `jcarter345/MustangPack300-demo` | The demo/preview site | Same as above. Transfer it together with the main repo. |
 | **Namecheap** | Domain `mustangpack300.org`, DNS, and the `cubmaster@` email forward | Namecheap → Domain → *Push domain* to a pack-owned Namecheap account. Note the renewal date and turn on auto-renew. |
+| **GoatCounter** (`mustangpack300.goatcounter.com`) | Site traffic stats | Settings → Users → add the new person, or change the account's email to a pack-owned one. |
 | **BeAScout / my.Scouting.org** | Registration link and pack listing | Managed by the Key 3 through Scouting America, not by the website. |
 
 > Tip: keep these on a **pack-owned email account** (e.g. a shared Gmail), not someone's personal email, so the next handoff is just a password change.
@@ -97,7 +98,8 @@ These are what a new maintainer actually needs. Transfer them, or add the new pe
 | FAQ | `content/faq/_index.md` |
 | When We Meet (meeting schedule) | `content/events/_index.md` |
 | Reference links | `data/references.yaml` |
-| Address, meeting time, contact email, BeAScout link, entrance directions, map | `hugo.toml` (the `[params]` section) |
+| Contact email, BeAScout link, entrance directions, map pin, stats | `hugo.toml` (the `[params]` section) |
+| Meeting time or address | `hugo.toml`, **and** the page text. They're written out in several places: search the repo for `6–7 PM` or `10928` and update every match (home page, About, FAQ, Costs, When We Meet, `layouts/shortcodes/visit.html`, and the search-engine block in `layouts/_default/baseof.html`). |
 
 ### Preview a change on the demo site (before it goes live)
 
@@ -113,6 +115,8 @@ Use this for anything bigger than a typo, or when the committee should see it fi
 > The demo shows **one branch at a time**: whichever was deployed last.
 
 ### Post a news item
+> The News page is turned off until there's a first post. When you publish one, also delete the `build:` lines in `content/posts/_index.md` (see the note in that file).
+
 1. Open `content/posts/` → **Add file** → **Create new file**.
 2. Name it like `pinewood-derby-2027.md` and paste:
    ```
@@ -121,7 +125,7 @@ Use this for anything bigger than a typo, or when the committee should see it fi
    date: 2027-01-15
    draft: false
    ---
-   Short summary shown on the home page.
+   Short summary shown on the News page.
    <!--more-->
    The rest of the post.
    ```
@@ -132,10 +136,10 @@ Use this for anything bigger than a typo, or when the committee should see it fi
 For one-off events. The page only opens from its link or QR code. It isn't on the home page, menu, or News page, and search engines are told to skip it.
 
 1. Open `content/summer/` → **Add file** → **Create new file**.
-2. Name it like `stomp-rockets.md` (lowercase, dashes, no spaces) and paste:
+2. Name it like `pinewood-derby.md` (lowercase, dashes, no spaces) and paste:
    ```
    ---
-   title: "Stomp Rockets"
+   title: "Pinewood Derby"
    description: "Short summary shown on the summer page and when the link is shared."
    event_date: 2027-07-05
    ---
@@ -144,8 +148,8 @@ For one-off events. The page only opens from its link or QR code. It isn't on th
    - **When:** Monday, July 5 · 6:30–7:30 PM
    - **Where:** Good Shepherd UMC, 10928 SW 15th St, Yukon, OK 73099
    ```
-3. Commit to `main`. In about 2 minutes the page is at `mustangpack300.org/summer/stomp-rockets/`.
-4. Get the QR code: open `mustangpack300.org/summer/stomp-rockets/qr.png`, save the image, and put it on your flyer. Scan it before you print.
+3. Commit to `main`. In about 2 minutes the page is at `mustangpack300.org/summer/pinewood-derby/`.
+4. Get the QR code: open `mustangpack300.org/summer/pinewood-derby/qr.png`, save the image, and put it on your flyer. Scan it before you print.
 
 - **All summer events:** `mustangpack300.org/summer/` lists every page in the folder automatically, soonest `event_date` first. It is hidden the same way. To take an event off the list, delete its file or set `draft: true` (its link and QR code stop working too).
 - **Don't rename the file after printing.** The QR code points to the file name. Editing the page is fine.

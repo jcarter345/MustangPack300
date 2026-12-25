@@ -2,8 +2,10 @@
 #       DNS CNAME record  www -> jcarter345.github.io  so https://www. works.
 baseURL = "https://mustangpack300.org/"
 languageCode = "en-us"
-title = "Cub Scout Pack 300 | Yukon, OK"
+title = "Cub Scout Pack 300 | Yukon & Mustang, OK"
 enableRobotsTXT = true
+# No category/tag pages (turn back on by deleting this line if posts start using them)
+disableKinds = ["taxonomy", "term"]
 
 # Enable content section summaries
 summaryLength = 50
@@ -13,8 +15,10 @@ summaryLength = 50
   pagerSize = 6
 
 [params]
-  description = "Cub Scout Pack 300 in Yukon, OK — fun, friendship, and adventure for kids in kindergarten through 5th grade. Visitors always welcome!"
-  tagline = "Do Your Best"
+  description = "Cub Scout Pack 300 serves Yukon and Mustang families: adventure, friends, and confidence for boys and girls in kindergarten through 5th grade. Visit any Monday school night."
+  tagline = "Do Your Best"   # footer only
+  hero_headline = "Adventure, friends, and confidence for kids K–5. Come try a Monday night, free."
+  area = "Yukon & Mustang, OK"   # short location shown in the hero
   pack_number = "300"
   og_image    = "/images/og-share.jpg"
 
@@ -39,6 +43,11 @@ summaryLength = 50
   contact_email = "cubmaster@mustangpack300.org"
   facebook_url  = ""
 
+  # Site traffic stats (GoatCounter, free, no cookies). Put the site code from goatcounter.com
+  # here, e.g. "pack300" for https://pack300.goatcounter.com. Leave blank to turn stats off.
+  # Only counts on the live site: never on the demo or when previewing locally.
+  goatcounter = "mustangpack300"
+
 [menus]
   [[menus.main]]
     name       = "About"
@@ -61,10 +70,16 @@ summaryLength = 50
     url        = "/faq/"
     weight     = 4
   [[menus.main]]
-    name       = "References"
+    name       = "Family Resources"
     pageRef    = "/references"
     url        = "/references/"
     weight     = 5
+  [[menus.main]]
+    name       = "Visit Us"
+    url        = "/#come-see-us"
+    weight     = 6
+    [menus.main.params]
+      class = "nav-cta"
 
 [sitemap]
   changefreq = "weekly"
